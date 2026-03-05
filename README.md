@@ -42,4 +42,6 @@ The goal is to create a clean, maintainable, and component-driven structure that
 
 ---
 
-## Project Structure
+## Status
+
+🚧 Project currently in development.
